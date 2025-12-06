@@ -1,0 +1,224 @@
+{
+  "admin": {
+    "id": "atlantis-task-follow-hub",
+    "password": "atlantis-task-follow-hub-01A"
+  },
+  "users": [
+    {
+      "id": "A7KQ92LT",
+      "name": "User One",
+      "email": "user1@example.com",
+      "password": "pG4xT9mQ"
+    },
+    {
+      "id": "A9DLM3XW",
+      "name": "User Two",
+      "email": "user2@example.com",
+      "password": "T7qkF25z"
+    },
+    {
+      "id": "A4XPR8CN",
+      "name": "User Three",
+      "email": "user3@example.com",
+      "password": "hL92vQwT"
+    },
+    {
+      "id": "A3MBQ7ZP",
+      "name": "User Four",
+      "email": "user4@example.com",
+      "password": "R8mfe3Kp"
+    },
+    {
+      "id": "A2JTN6RV",
+      "name": "User Five",
+      "email": "user5@example.com",
+      "password": "cP5tL0sZ"
+    },
+    {
+      "id": "A8WFS5BQ",
+      "name": "User Six",
+      "email": "user6@example.com",
+      "password": "Kx72pLmN"
+    },
+    {
+      "id": "A1CRZ9MW",
+      "name": "User Seven",
+      "email": "user7@example.com",
+      "password": "zQ0mT5Fp"
+    },
+    {
+      "id": "A6YGQ4DT",
+      "name": "User Eight",
+      "email": "user8@example.com",
+      "password": "N4kP3sVr"
+    },
+    {
+      "id": "A5LXN2KP",
+      "name": "User Nine",
+      "email": "user9@example.com",
+      "password": "bS8dT9Qw"
+    },
+    {
+      "id": "A7QBR3VF",
+      "name": "User Ten",
+      "email": "user10@example.com",
+      "password": "Xf61pLmR"
+    },
+    {
+      "id": "A9WSL8TN",
+      "name": "User Eleven",
+      "email": "user11@example.com",
+      "password": "mD3gH6sQ"
+    },
+    {
+      "id": "A2KJF7CP",
+      "name": "User Twelve",
+      "email": "user12@example.com",
+      "password": "L2pFq8Kz"
+    },
+    {
+      "id": "A3NRP4GV",
+      "name": "User Thirteen",
+      "email": "user13@example.com",
+      "password": "tS7wE9dM"
+    },
+    {
+      "id": "A8ZMT6JQ",
+      "name": "User Fourteen",
+      "email": "user14@example.com",
+      "password": "Q4kX1bPs"
+    },
+    {
+      "id": "A1BLQ5RW",
+      "name": "User Fifteen",
+      "email": "user15@example.com",
+      "password": "fT9rM2vH"
+    },
+    {
+      "id": "A4JPC9ND",
+      "name": "User Sixteen",
+      "email": "user16@example.com",
+      "password": "W6mQe1Zt"
+    },
+    {
+      "id": "A6FMT2KW",
+      "name": "User Seventeen",
+      "email": "user17@example.com",
+      "password": "yH3pT8cL"
+    },
+    {
+      "id": "A5QSX3PD",
+      "name": "User Eighteen",
+      "email": "user18@example.com",
+      "password": "S9lFv0nQ"
+    },
+    {
+      "id": "A9HVD7XC",
+      "name": "User Nineteen",
+      "email": "user19@example.com",
+      "password": "gP1rQ6sB"
+    },
+    {
+      "id": "A7KML4WB",
+      "name": "User Twenty",
+      "email": "user20@example.com",
+      "password": "U8tM5hKs"
+    },
+    {
+      "id": "A2XTR1NV",
+      "name": "User Twentyone",
+      "email": "user21@example.com",
+      "password": "dR6vT0yQ"
+    },
+    {
+      "id": "A3WBL8QK",
+      "name": "User Twentytwo",
+      "email": "user22@example.com",
+      "password": "J9fC2mLp"
+    },
+    {
+      "id": "A5GZQ7DM",
+      "name": "User Twentythree",
+      "email": "user23@example.com",
+      "password": "pT4bV8sN"
+    },
+    {
+      "id": "A8JMW2CR",
+      "name": "User Twentyfour",
+      "email": "user24@example.com",
+      "password": "H3nQw6Kx"
+    },
+    {
+      "id": "A1PLS6ZF",
+      "name": "User Twentyfive",
+      "email": "user25@example.com",
+      "password": "Z7vM1dTs"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "afe98d6f-b5fb-4457-8fca-3c08679a786e",
+      "title": "vote",
+      "category": "coinmarketcap",
+      "description": "https://coinmarketcap.com/currencies/atlantis-coin/",
+      "reward": "5",
+      "createdAt": 1765006495653
+    },
+    {
+      "id": "22f7159c-0c6f-4ca3-aaf3-bee3ef1455ec",
+      "title": "hELLO",
+      "category": "facebook",
+      "description": "",
+      "reward": 0,
+      "createdAt": 1765014450484
+    },
+    {
+      "id": "9872f131-19e6-4e69-9bad-2628b178c8c0",
+      "title": "Like",
+      "category": "facebook",
+      "description": "https://x.com/Ashoksha_20/status/1996458793027432551?s=20",
+      "reward": "5",
+      "createdAt": 1765015574926
+    },
+    {
+      "id": "2c13b3d9-273b-4c96-98f8-4edae7b3daff",
+      "title": "vote",
+      "category": "coinmarketcap",
+      "description": "/",
+      "reward": "5",
+      "createdAt": 1765016910664
+    }
+  ],
+  "submissions": [
+    {
+      "id": "acdae889-5758-4f48-a99c-520beb98cddc",
+      "taskId": "afe98d6f-b5fb-4457-8fca-3c08679a786e",
+      "userId": "mihasib",
+      "proofLink": "url done",
+      "note": "",
+      "screenshot": "/uploads/1765007227899-Screenshot_16.png",
+      "status": "approved",
+      "createdAt": 1765007227939
+    },
+    {
+      "id": "456a2e93-0d0e-4696-9927-f84ff07d02c7",
+      "taskId": "22f7159c-0c6f-4ca3-aaf3-bee3ef1455ec",
+      "userId": "mihasib",
+      "proofLink": "done",
+      "note": "",
+      "screenshot": "/uploads/1765017499489-57567567.png",
+      "status": "approved",
+      "createdAt": 1765017499494
+    },
+    {
+      "id": "b4a55750-a503-4bcc-84c9-bc9c47d8ff58",
+      "taskId": "2c13b3d9-273b-4c96-98f8-4edae7b3daff",
+      "userId": "A4JPC9ND",
+      "proofLink": "done",
+      "note": "",
+      "screenshot": null,
+      "status": "approved",
+      "createdAt": 1765017891169
+    }
+  ]
+}
